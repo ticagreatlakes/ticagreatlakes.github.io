@@ -1,4 +1,4 @@
-{:title "Medina, Ohio REGIONAL"
+{:title "Mansfield, Ohio REGIONAL"
  :tica  "https://shows.tica.org/en/component/toes/shows#show3620"
  :end   "Aug 01"
  :layout :post
